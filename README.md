@@ -1,8 +1,8 @@
 # JSON Cleanup Sprint
 
-[![contest](https://make.fun/badge/contest/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88.svg?repo=feifei123111/micros43-jsoncleanup)](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88)
-[![live rank](https://make.fun/badge/rank/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88.svg?repo=feifei123111/micros43-jsoncleanup)](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/leaderboard)
-[![live reward](https://make.fun/badge/reward/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88.svg?repo=feifei123111/micros43-jsoncleanup)](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/leaderboard)
+[![contest](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88.svg)](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88)
+[![live rank](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/feifei123111/micros43-jsoncleanup/rank.svg)](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/leaderboard)
+[![live reward](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/feifei123111/micros43-jsoncleanup/reward.svg)](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/leaderboard)
 
 Entry for the make.fun contest
 [JSON Cleanup Sprint: One Program, Perfect Output](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88)
